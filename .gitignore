@@ -75,6 +75,11 @@ dist
 .cache/
 public
 
+# SQLite artifacts
+leaderboard.db
+leaderboard.db-shm
+leaderboard.db-wal
+
 # Storybook build outputs
 .out
 .storybook-out
